@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica 1 - JavaScript</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Gestión de Usuarios</h1>
+        
+        <div class="search-container">
+            <label for="search">Buscar usuarios:</label>
+            <input type="text" id="search" placeholder="Escribe al menos 3 caracteres...">
+        </div>
+        
+        <table id="users-table">
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Apellidos</th>
+                    <th>Email</th>
+                    <th>Teléfono</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody id="users-table-body">
+              
+            </tbody>
+        </table>
+    </div>
+    
+    <script src="users.data.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
